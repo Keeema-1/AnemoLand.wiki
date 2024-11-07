@@ -25,4 +25,4 @@
 
 ## ダウンロード
 
-　[[ダウンロード用ページはこちら]](https://github.com/Keeema-1/AnemoLand/wiki/2．ダウンロード用ページ)
+[[最新版のダウンロードはこちら]](https://github.com/Keeema-1/AnemoLand/releases/latest)
