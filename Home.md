@@ -70,9 +70,11 @@
 - BGMer様 (http://bgmer.net)
   - ボクサーズロード
 
-#### - 開発に使用したツール
-- AnimatedJava (https://github.com/Animated-Java/animated-java)
-- Datapack Helper Plus (https://github.com/SpyglassMC/Spyglass)
+#### - 開発に使用したもの
+- BlockBench(https://www.blockbench.net/)
+  - AnimatedJava (https://github.com/Animated-Java/animated-java)
+- Visual Studio Code (https://code.visualstudio.com/)
+  - Datapack Helper Plus (https://github.com/SpyglassMC/Spyglass)
 - Datapack Generators (https://misode.github.io)
 
 
