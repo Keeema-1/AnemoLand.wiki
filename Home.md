@@ -10,16 +10,16 @@
 
 #### - プレイ環境
 - Minecraft Java Edition version 1.21.3 対象
-- シングルプレイ向け（マルチプレイは仮実装済です。）
+- シングルプレイ・マルチプレイ可能
 - MODや他のデータパック、リソースパックとの併用で問題が生じる可能性があります。
-- 三人称視点でのプレイを想定しています。
+- 三人称視点でのプレイを想定しています。（一人称視点でも問題なくプレイできます。）
 - プレイ環境のスペックによっては、快適に動作しない可能性があります。
 - 実験的な要素を使用しているため、ワールドを開く際に警告が表示されます。「危険性を理解して読み込む」を選択してプレイしてください。
 
 #### - ベータ版の内容
-- 4種類のモブ・5種類のボスが登場します。
+- 6種類のモブ・8種類のボスが登場します。
 - 倒したボスの素材を使用して装備の購入・強化を行うことができます。
-- デバッグやバランス調整が不十分である可能性があります。ボスの攻撃の種類も今後追加予定です。
+- デバッグやバランス調整が不十分である可能性があります。
 
 #### - プレイ方法
 
@@ -43,10 +43,11 @@
 
 例：
 > 配布マップ「AnemoLand」配布ページ：  
-> https://github.com/Keeema-1/AnemoLand
+> https://github.com/Keeema-1/AnemoLand  
+> (製作 Keeema)
 
 - **ベータ版の動画投稿・配信の際は、ベータ版であることを伝えるようにしてください。**
-- プレイ中にお借りしているフリーBGMが流れます。（下のクレジットに使用BGM一覧があります。）動画投稿の際にはご自身で規約の確認をお願いします。ゲーム設定の音量設定で、BGMが流れないようにもできます。
+- プレイ中にお借りしているフリーBGMが流れます。（下のクレジットに使用BGM一覧があります。）動画投稿の際にはご自身でBGMの規約の確認を行うか、ゲーム設定の音量設定でBGMが流れないように設定することを推奨します。
 
 #### - 禁止事項
 - 2次配布の禁止
@@ -56,10 +57,23 @@
 [[最新版のダウンロードはこちら]](https://github.com/Keeema-1/AnemoLand/releases/latest)
 
 
+## ライセンス
+データパックごとにライセンスが分かれています。
+- Hirobao_Player_Motion
+  - [CC-0](Hirobao_Player_Motion/LICENSE) / [ひろばお](https://github.com/Hirobao1)様
+- km-distance
+  - [MIT-License](km-distance/LICENSE) / [こま](https://github.com/komaramune)様
+- AnemoLand-dp
+  - [MIT-License](AnemoLand_dp/LICENSE) / [Keeema](https://github.com/Keeema-1)
+- AnimatedJava
+  - [AnimatedJava](https://github.com/Animated-Java/animated-java)を用いて生成しています。
+
 ## クレジット
-#### - 使用しているライブラリ等
-- PlayerMotion / ひろばお様 (https://github.com/Hirobao1/CustomEnchant_PlayerMotion)
-- AnimatedJava (https://github.com/Animated-Java/animated-java)
+#### - 使用しているデータパック
+- プレイヤーモーション用ライブラリ
+  - [PlayerMotion](https://github.com/Hirobao1/CustomEnchant_PlayerMotion) / [ひろばお](https://github.com/Hirobao1)様
+- 距離測定用ライブラリ
+  - [km-distance](https://github.com/komaramune/km-distance) / [こま](https://github.com/komaramune)様
 
 #### - 使用しているBGM
 - ポケットサウンド様 (https://pocket-se.info)
@@ -67,19 +81,18 @@
 - PeriTune様 (https://peritune.com)
   - prairie3
   - Amenoshita3
+  - Climbing
 - 魔王魂様 (https://maou.audio)
   - オーケストラ21 新たな危険
 - BGMer様 (http://bgmer.net)
   - ボクサーズロード
 
-#### - 開発に使用したもの
-- BlockBench(https://www.blockbench.net/)
+#### - 開発に使用したツール
+- BlockBench (https://www.blockbench.net)
   - AnimatedJava (https://github.com/Animated-Java/animated-java)
-- Visual Studio Code (https://code.visualstudio.com/)
-  - Datapack Helper Plus (https://github.com/SpyglassMC/Spyglass)
+- Datapack Helper Plus (https://github.com/SpyglassMC/Spyglass)
 - Datapack Generators (https://misode.github.io)
-
 
 ## 各種URL
 - 作者X (https://x.com/keeema_1)
-- フィードバック・バグ報告フォーム (https://forms.gle/CegHeFGgVCzK4VpD8)
+- フィードバック・バグ報告フォーム (https://forms.gle/kiugkUPRHptE52qx7)
