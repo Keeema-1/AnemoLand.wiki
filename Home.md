@@ -43,7 +43,7 @@
 
 例：
 > 配布マップ「AnemoLand」配布ページ：  
-> https://github.com/Keeema-1/AnemoLand  
+> https://github.com/Keeema-1/AnemoLand/wiki  
 > (製作 Keeema)
 
 - **ベータ版の動画投稿・配信の際は、ベータ版であることを伝えるようにしてください。**
