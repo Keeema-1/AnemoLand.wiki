@@ -1,6 +1,6 @@
 # ボスバトル系配布マップ「AnemoLand」Beta
 
-![logo_bosses](https://github.com/user-attachments/assets/0e85b50d-2066-486a-a651-6d45a73e3528)
+![logo_beta1_small](https://github.com/user-attachments/assets/66ac7ba3-de21-4492-a5e4-73af53a1f41d)
 
 #### ボスモンスターと戦い、装備を強化し、ペットを育てよう！
 
