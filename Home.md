@@ -8,6 +8,8 @@
 ボスモンスターを討伐すると、新たな武器･防具が解放されていきます。  
 登場するモンスターたちをペットにして、ともに戦わせることもできます。
 
+内容紹介動画はこちら：https://youtu.be/93FZuPjZ7pQ?si=dadLgKtAUkRinJP8
+
 #### - プレイ環境
 - Minecraft Java Edition version 1.21.3 対象
 - シングルプレイ・マルチプレイ両対応
